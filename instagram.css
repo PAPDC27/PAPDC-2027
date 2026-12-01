@@ -1,0 +1,484 @@
+
+/* =========================================
+   PAPDC 2027
+   INSTAGRAM LANDING PAGE
+========================================= */
+
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* 2. BODY & BACKGROUND */
+
+body {
+    min-height: 100vh;
+    padding: 40px 5%;
+
+    font-family: Arial, sans-serif;
+    color: #FFFFFF;
+
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(75, 35, 160, 0.25),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 70%,
+            rgba(0, 120, 200, 0.20),
+            transparent 35%
+        ),
+        #080D19;
+
+    position: relative;
+    isolation: isolate;
+}
+
+
+/* 3. STAR BACKGROUND */
+
+.star-field {
+    position: fixed;
+    inset: 0;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+.star {
+    position: absolute;
+    display: block;
+
+    border-radius: 50%;
+
+    opacity: 0;
+
+    box-shadow:
+        0 0 4px currentColor,
+        0 0 9px currentColor;
+
+    animation: starTwinkle 4s ease-in-out infinite;
+}
+
+@keyframes starTwinkle {
+
+    0%, 100% {
+        opacity: 0.2;
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: 0.9;
+        transform: scale(1.3);
+    }
+
+}
+
+
+/* 4. MAIN CONTAINER */
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+/* 5. HEADER */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 90px;
+}
+
+
+/* Back Button */
+
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #AAB5CB;
+    text-decoration: none;
+
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.back-button span {
+    font-size: 20px;
+    color: #55D5FF;
+}
+
+.back-button:hover {
+    color: #55D5FF;
+    transform: translateX(-4px);
+}
+
+
+/* Page Label */
+
+.page-label {
+    color: #FFFFFF;
+
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.page-label span {
+    color: #55D5FF;
+}
+
+
+/* 6. MAIN CONTENT */
+
+.main-content {
+    width: 100%;
+    max-width: 760px;
+    margin: auto;
+}
+
+
+/* 7. INTRODUCTION */
+
+.intro {
+    margin-bottom: 45px;
+}
+
+.section-number {
+    display: block;
+
+    color: #55D5FF;
+
+    font-size: 11px;
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+.intro h1 {
+    color: #FFFFFF;
+
+    font-size: clamp(34px, 6vw, 58px);
+    line-height: 1.15;
+
+    letter-spacing: 2px;
+}
+
+.intro h1 span {
+    color: #55D5FF;
+}
+
+.intro p {
+    max-width: 480px;
+
+    color: #AAB5CB;
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin-top: 18px;
+}
+
+
+/* 8. INSTAGRAM LIST */
+
+.instagram-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+/* Instagram Card */
+
+.instagram-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    min-height: 125px;
+
+    padding: 24px 28px;
+
+    color: #FFFFFF;
+    text-decoration: none;
+
+    background: rgba(28, 39, 65, 0.65);
+
+    border: 1px solid rgba(85, 213, 255, 0.20);
+    border-radius: 13px;
+
+    transition:
+        transform 0.35s ease,
+        background 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* Card Content */
+
+.card-content {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.card-number {
+    align-self: flex-start;
+
+    color: #55D5FF;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* Instagram Icon */
+
+.instagram-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    border: 1px solid rgba(85, 213, 255, 0.55);
+    border-radius: 13px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(85, 213, 255, 0.18),
+            rgba(167, 139, 250, 0.22)
+        );
+}
+
+
+/* Card Text */
+
+.card-text h2 {
+    font-size: 17px;
+    font-weight: 600;
+
+    margin-bottom: 9px;
+}
+
+.card-text p {
+    max-width: 390px;
+
+    color: #A0ABC0;
+
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* Card Arrow */
+
+.card-arrow {
+    color: #55D5FF;
+
+    font-size: 24px;
+
+    transition: transform 0.3s ease;
+}
+
+
+/* 9. CARD HOVER */
+
+.instagram-card:hover {
+    transform: translateY(-4px);
+
+    background: rgba(40, 65, 105, 0.90);
+
+    border-color: #55D5FF;
+
+    box-shadow:
+        0 8px 25px rgba(0, 180, 255, 0.12),
+        0 0 15px rgba(85, 213, 255, 0.12);
+}
+
+.instagram-card:hover .card-arrow {
+    transform: translate(5px, -5px);
+}
+
+
+/* 10. FOOTER NOTE */
+
+.footer-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #8793AB;
+
+    font-size: 9px;
+    letter-spacing: 2px;
+
+    margin-top: 35px;
+}
+
+.footer-note span {
+    display: inline-block;
+
+    width: 7px;
+    height: 7px;
+
+    background: #55D5FF;
+    border-radius: 50%;
+
+    box-shadow: 0 0 10px #55D5FF;
+}
+
+
+/* 11. FOOTER */
+
+.footer {
+    text-align: center;
+
+    margin-top: 100px;
+
+    color: #707B91;
+
+    font-size: 10px;
+    line-height: 2;
+}
+
+
+/* 12. TABLET RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    body {
+        padding: 35px 6%;
+    }
+
+    .header {
+        margin-bottom: 75px;
+    }
+
+    .main-content {
+        max-width: 650px;
+    }
+
+}
+
+
+/* 13. MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 28px 18px;
+    }
+
+    .header {
+        margin-bottom: 65px;
+    }
+
+    .back-button {
+        font-size: 10px;
+    }
+
+    .page-label {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .intro {
+        margin-bottom: 35px;
+    }
+
+    .intro h1 {
+        font-size: 35px;
+    }
+
+    .intro p {
+        font-size: 12px;
+    }
+
+    .instagram-card {
+        min-height: 115px;
+        padding: 20px 15px;
+    }
+
+    .card-content {
+        gap: 12px;
+    }
+
+    .card-number {
+        font-size: 9px;
+    }
+
+    .instagram-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 12px;
+    }
+
+    .card-text h2 {
+        font-size: 13px;
+    }
+
+    .card-text p {
+        font-size: 10px;
+        max-width: 190px;
+    }
+
+    .card-arrow {
+        font-size: 20px;
+    }
+
+    .footer {
+        margin-top: 75px;
+        font-size: 9px;
+    }
+
+}
+
+
+/* 14. ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+
+
+/* =========================================
+   END OF INSTAGRAM CSS
+========================================= */

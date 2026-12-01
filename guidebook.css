@@ -1,0 +1,311 @@
+
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    background: #080D19;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+
+    background-image:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(85, 213, 255, 0.10),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 80%,
+            rgba(167, 139, 250, 0.10),
+            transparent 35%
+        );
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: min(100% - 48px, 1100px);
+    margin: 0 auto;
+    padding: 35px 0;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 65px;
+}
+
+.back-button {
+    color: #AAB8CE;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    color: #55D5FF;
+}
+
+.page-label {
+    color: #55D5FF;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.page-label span {
+    color: #AAB8CE;
+}
+
+/* GUIDE CONTENT */
+.guide-content {
+    background: #0D172B;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 22px;
+    padding: 45px;
+}
+
+/* TOP INFO */
+.top-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.section-label {
+    color: #55D5FF;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+.status {
+    color: #55D5FF;
+    background: rgba(85, 213, 255, 0.12);
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+}
+
+/* BOOK ICON */
+.book-icon {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #192A47;
+    border: 1px solid rgba(85, 213, 255, 0.25);
+    border-radius: 18px;
+
+    margin-bottom: 30px;
+}
+
+.book-icon span {
+    color: #55D5FF;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* HEADING */
+h1 {
+    font-size: clamp(30px, 5vw, 52px);
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #55D5FF;
+}
+
+/* DESCRIPTION */
+.description {
+    color: #B8C7DF;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 700px;
+    margin-bottom: 35px;
+}
+
+/* INFORMATION CARD */
+.information-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    background: #192A47;
+    border-radius: 14px;
+    padding: 25px;
+
+    margin-bottom: 18px;
+}
+
+.document-icon {
+    min-width: 58px;
+    height: 68px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(85, 213, 255, 0.12);
+    border: 1px solid rgba(85, 213, 255, 0.3);
+    border-radius: 10px;
+
+    color: #55D5FF;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.document-text h2 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.document-text p {
+    color: #55D5FF;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.document-text span {
+    color: #B8C7DF;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* GUIDE BUTTON */
+.guide-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    padding: 22px;
+
+    background: #55D5FF;
+    color: #071323;
+
+    text-decoration: none;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.guide-button:hover {
+    background: #8BE4FF;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(85, 213, 255, 0.2);
+}
+
+/* FOOTER CAPTION */
+.footer-caption {
+    text-align: center;
+    color: #AAB8CE;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    line-height: 1.7;
+    margin-top: 22px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    color: #74849D;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+
+    .container {
+        width: min(100% - 30px, 1100px);
+        padding: 22px 0;
+    }
+
+    .header {
+        margin-bottom: 40px;
+        gap: 15px;
+    }
+
+    .page-label {
+        font-size: 10px;
+    }
+
+    .guide-content {
+        padding: 25px 20px;
+    }
+
+    .top-info {
+        margin-bottom: 28px;
+        gap: 10px;
+    }
+
+    .section-label {
+        font-size: 10px;
+    }
+
+    .status {
+        font-size: 9px;
+        padding: 7px 10px;
+    }
+
+    .book-icon {
+        width: 65px;
+        height: 65px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .information-card {
+        gap: 15px;
+        padding: 18px;
+    }
+
+    .document-icon {
+        min-width: 48px;
+        height: 58px;
+        font-size: 13px;
+    }
+
+    .document-text h2 {
+        font-size: 16px;
+    }
+
+    .document-text p {
+        font-size: 10px;
+    }
+
+    .document-text span {
+        font-size: 11px;
+    }
+
+    .guide-button {
+        padding: 19px;
+        font-size: 15px;
+    }
+
+}

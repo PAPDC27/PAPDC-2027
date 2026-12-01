@@ -1,0 +1,242 @@
+
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    background: #080D19;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+
+    background-image:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(85, 213, 255, 0.10),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 80%,
+            rgba(167, 139, 250, 0.10),
+            transparent 35%
+        );
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: min(100% - 48px, 1100px);
+    margin: 0 auto;
+    padding: 35px 0;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 65px;
+}
+
+.back-button {
+    color: #AAB8CE;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    color: #55D5FF;
+}
+
+.page-label {
+    color: #55D5FF;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.page-label span {
+    color: #AAB8CE;
+}
+
+/* REGISTRATION CONTENT */
+.registration-content {
+    background: #0D172B;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 22px;
+    padding: 45px;
+}
+
+/* TOP INFO */
+.top-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.section-label {
+    color: #55D5FF;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+.status {
+    color: #00D68F;
+    background: rgba(0, 214, 143, 0.12);
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+}
+
+/* HEADING */
+h1 {
+    font-size: clamp(30px, 5vw, 52px);
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #55D5FF;
+}
+
+/* DESCRIPTION */
+.description {
+    color: #B8C7DF;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* INFORMATION CARD */
+.information-card {
+    background: #192A47;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 18px;
+}
+
+.information-card h2 {
+    font-size: 19px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.information-card p {
+    color: #B8C7DF;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* REGISTER BUTTON */
+.register-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    padding: 22px;
+
+    background: #55D5FF;
+    color: #071323;
+
+    text-decoration: none;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.register-button:hover {
+    background: #8BE4FF;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(85, 213, 255, 0.2);
+}
+
+/* FOOTER CAPTION */
+.footer-caption {
+    text-align: center;
+    color: #AAB8CE;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    line-height: 1.7;
+    margin-top: 22px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    color: #74849D;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+
+    .container {
+        width: min(100% - 30px, 1100px);
+        padding: 22px 0;
+    }
+
+    .header {
+        margin-bottom: 40px;
+        gap: 15px;
+    }
+
+    .page-label {
+        font-size: 10px;
+    }
+
+    .registration-content {
+        padding: 25px 20px;
+    }
+
+    .top-info {
+        margin-bottom: 28px;
+    }
+
+    .section-label {
+        font-size: 10px;
+    }
+
+    .status {
+        font-size: 10px;
+        padding: 7px 10px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .information-card {
+        padding: 20px;
+    }
+
+    .information-card h2 {
+        font-size: 16px;
+    }
+
+    .information-card p {
+        font-size: 12px;
+    }
+
+    .register-button {
+        padding: 19px;
+        font-size: 15px;
+    }
+
+}

@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Person | PAPDC 2027</title>
+
+    <link rel="stylesheet" href="whatsapp.css">
+</head>
+
+<body>
+
+    <!-- STAR BACKGROUND -->
+    <div class="star-field" id="starField"></div>
+
+    <main class="container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <a href="index.html" class="back-button">
+                <span>←</span>
+                Back to Home
+            </a>
+
+            <div class="page-label">
+                PAPDC 2027
+                <span> / CONTACT</span>
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <section class="main-content">
+
+            <!-- INTRODUCTION -->
+            <div class="intro">
+
+                <span class="section-number">
+                    05 — GET IN TOUCH
+                </span>
+
+                <h1>
+                    LET'S START
+                    <span>A CONVERSATION.</span>
+                </h1>
+
+                <p>
+                    Have questions about PAPDC 2027?
+                    Reach out to our team through the
+                    contact persons below.
+                </p>
+
+            </div>
+
+            <!-- CONTACT PERSON LIST -->
+            <div class="contact-list">
+
+                <!-- CONTACT PERSON 1 -->
+                <a
+                    href="https://wa.me/6285126207651"
+                    class="contact-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    <div class="card-content">
+
+                        <span class="card-number">01</span>
+
+                        <div class="whatsapp-icon">
+                            WA
+                        </div>
+
+                        <div class="card-text">
+
+                            <h2>Vin</h2>
+
+                            <p>
+                                0851-2620-7651
+                                <br>
+                                Contact Person 1
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <span class="card-arrow">↗</span>
+
+                </a>
+
+                <!-- CONTACT PERSON 2 -->
+                <a
+                    href="https://wa.me/62895429026673"
+                    class="contact-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    <div class="card-content">
+
+                        <span class="card-number">02</span>
+
+                        <div class="whatsapp-icon">
+                            WA
+                        </div>
+
+                        <div class="card-text">
+
+                            <h2>Sasa</h2>
+
+                            <p>
+                                0895-4290-26673
+                                <br>
+                                Contact Person 2
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <span class="card-arrow">↗</span>
+
+                </a>
+
+            </div>
+
+            <!-- FOOTER NOTE -->
+            <div class="footer-note">
+
+                <span></span>
+
+                WE ARE HERE TO HELP YOU
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <p>
+                POLYTECHNIC ASIAN PARLIAMENTARY
+                DEBATE CHAMPIONSHIP
+            </p>
+
+            <p>
+                © 2027 PAPDC. ALL RIGHTS RESERVED.
+            </p>
+
+        </footer>
+
+    </main>
+
+    <!-- STAR GENERATOR -->
+    <script>
+
+        const starField = document.getElementById("starField");
+
+        const starColors = [
+            "#FFFFFF",
+            "#55D5FF",
+            "#A78BFA"
+        ];
+
+        for (let i = 0; i < 65; i++) {
+
+            const star = document.createElement("span");
+
+            star.className = "star";
+
+            const size = Math.random() * 1.5 + 1;
+            const positionX = Math.random() * 100;
+            const positionY = Math.random() * 100;
+            const delay = Math.random() * 8;
+            const duration = Math.random() * 2 + 3;
+
+            const color =
+                starColors[
+                    Math.floor(Math.random() * starColors.length)
+                ];
+
+            star.style.left = positionX + "%";
+            star.style.top = positionY + "%";
+            star.style.width = size + "px";
+            star.style.height = size + "px";
+            star.style.background = color;
+            star.style.color = color;
+            star.style.animationDelay = delay + "s";
+            star.style.animationDuration = duration + "s";
+
+            starField.appendChild(star);
+
+        }
+
+    </script>
+
+</body>
+</html>

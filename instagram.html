@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Instagram | PAPDC 2027</title>
+
+    <link rel="stylesheet" href="instagram.css">
+</head>
+
+<body>
+
+    <div class="star-field" id="starField"></div>
+
+    <main class="container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <a href="index.html" class="back-button">
+                <span>←</span>
+                Back to Home
+            </a>
+
+            <div class="page-label">
+                PAPDC 2027
+                <span> / SOCIAL MEDIA</span>
+            </div>
+
+        </header>
+
+
+        <!-- MAIN CONTENT -->
+        <section class="main-content">
+
+            <div class="intro">
+
+                <span class="section-number">04 — STAY CONNECTED</span>
+
+                <h1>
+                    FOLLOW OUR
+                    <span>JOURNEY.</span>
+                </h1>
+
+                <p>
+                    Stay connected with our community and follow
+                    the latest updates from PAPDC 2027.
+                </p>
+
+            </div>
+
+
+            <!-- INSTAGRAM CARDS -->
+            <div class="instagram-list">
+
+                <!-- UKM-B PNP -->
+                <a
+                    href="https://www.instagram.com/ukmbahasapnp/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="instagram-card"
+                >
+
+                    <div class="card-content">
+
+                        <span class="card-number">01</span>
+
+                        <div class="instagram-icon">
+                            IG
+                        </div>
+
+                        <div class="card-text">
+                            <h2>UKM-B PNP</h2>
+                            <p>
+                                Discover our community, activities,
+                                and latest updates.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <span class="card-arrow">↗</span>
+
+                </a>
+
+
+                <!-- PAPDC PNP 2027 -->
+                <a
+                    href="https://www.instagram.com/papdcpnp/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="instagram-card"
+                >
+
+                    <div class="card-content">
+
+                        <span class="card-number">02</span>
+
+                        <div class="instagram-icon">
+                            IG
+                        </div>
+
+                        <div class="card-text">
+                            <h2>PAPDC PNP 2027</h2>
+                            <p>
+                                Follow the official updates of
+                                Polytechnic Asian Parliamentary
+                                Debate Championship.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <span class="card-arrow">↗</span>
+
+                </a>
+
+            </div>
+
+
+            <!-- FOOTER NOTE -->
+            <div class="footer-note">
+                <span></span>
+                CONNECT WITH US ON INSTAGRAM
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <p>
+                POLYTECHNIC ASIAN PARLIAMENTARY
+                DEBATE CHAMPIONSHIP
+            </p>
+
+            <p>
+                © 2027 PAPDC. ALL RIGHTS RESERVED.
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- STAR GENERATOR -->
+    <script>
+
+        const starField = document.getElementById("starField");
+
+        const starColors = [
+            "#FFFFFF",
+            "#55D5FF",
+            "#A78BFA"
+        ];
+
+        for (let i = 0; i < 65; i++) {
+
+            const star = document.createElement("span");
+
+            star.className = "star";
+
+            const size = Math.random() * 1.5 + 1;
+            const positionX = Math.random() * 100;
+            const positionY = Math.random() * 100;
+            const delay = Math.random() * 8;
+            const duration = Math.random() * 2 + 3;
+
+            const color =
+                starColors[
+                    Math.floor(Math.random() * starColors.length)
+                ];
+
+            star.style.left = positionX + "%";
+            star.style.top = positionY + "%";
+            star.style.width = size + "px";
+            star.style.height = size + "px";
+            star.style.background = color;
+            star.style.animationDelay = delay + "s";
+            star.style.animationDuration = duration + "s";
+
+            starField.appendChild(star);
+
+        }
+
+    </script>
+
+</body>
+</html>

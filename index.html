@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PAPDC 2027 | Official Page</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- =====================================
+             HEADER
+        ====================================== -->
+
+        <header class="header">
+
+            <div class="brand">
+
+                <a href="index.html" class="brand-home">
+
+                    <img
+                        src="Assets/Logo PAPDC no bg.png"
+                        alt="PAPDC Logo"
+                        class="brand-logo"
+                    >
+
+                    <span class="brand-year">2027</span>
+
+                </a>
+
+                <p>
+                    POLYTECHNIC ASIAN PARLIAMENTARY
+                    DEBATE CHAMPIONSHIP
+                </p>
+
+            </div>
+
+            <div class="organizer">
+
+                ORGANIZED BY UKM-B PNP
+
+            </div>
+
+        </header>
+
+
+        <!-- =====================================
+             MAIN CONTENT
+        ====================================== -->
+
+        <section class="main-content">
+
+
+            <!-- OFFICIAL POSTER -->
+
+            <div class="poster-area">
+
+                <div class="section-heading">
+
+                    <span class="section-number">01</span>
+
+                    <h2>OFFICIAL EVENT POSTER</h2>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="poster-button"
+                    id="posterTrigger"
+                    aria-label="View official PAPDC 2027 poster"
+                >
+
+                    <img
+                        src="Assets/poster-papdc-2027.jpeg"
+                        alt="Official Poster PAPDC 2027"
+                        class="poster-image"
+                    >
+
+                </button>
+
+                <p class="poster-caption">
+                    DISCOVER THE OFFICIAL EVENT INFORMATION
+                </p>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <div class="navigation-area">
+
+                <div class="section-heading">
+
+                    <span class="section-number">02</span>
+
+                    <h2>EXPLORE PAPDC</h2>
+
+                </div>
+
+                <nav class="navigation-links">
+
+
+                    <!-- 01 REGISTRATION -->
+
+                    <a
+                        href="registration.html"
+                        class="nav-card"
+                    >
+
+                        <div class="nav-card-content">
+
+                            <span class="nav-number">01</span>
+
+                            <h3>Registration</h3>
+
+                            <p>
+                                Join the competition
+                            </p>
+
+                        </div>
+
+                        <span class="nav-arrow">↗</span>
+
+                    </a>
+
+
+                    <!-- 02 GUIDE BOOK -->
+
+                    <a
+                        href="guidebook.html"
+                        class="nav-card"
+                    >
+
+                        <div class="nav-card-content">
+
+                            <span class="nav-number">02</span>
+
+                            <h3>Guide Book</h3>
+
+                            <p>
+                                Explore the competition guidelines
+                            </p>
+
+                        </div>
+
+                        <span class="nav-arrow">↗</span>
+
+                    </a>
+
+
+                    <!-- 03 EVENT INFORMATION -->
+
+                    <a
+                        href="#"
+                        class="nav-card"
+                        data-placeholder-link
+                    >
+
+                        <div class="nav-card-content">
+
+                            <span class="nav-number">03</span>
+
+                            <h3>Event Information</h3>
+
+                            <p>
+                                Discover more about PAPDC 2027
+                            </p>
+
+                        </div>
+
+                        <span class="nav-arrow">↗</span>
+
+                    </a>
+
+
+                    <!-- 04 INSTAGRAM -->
+
+                    <a
+                        href="instagram.html"
+                        class="nav-card"
+                    >
+
+                        <div class="nav-card-content">
+
+                            <span class="nav-number">04</span>
+
+                            <h3>Instagram</h3>
+
+                            <p>
+                                Follow our latest updates
+                            </p>
+
+                        </div>
+
+                        <span class="nav-arrow">↗</span>
+
+                    </a>
+
+
+                    <!-- 05 CONTACT PERSON -->
+
+                    <a
+                        href="whatsapp.html"
+                        class="nav-card"
+                    >
+
+                        <div class="nav-card-content">
+
+                            <span class="nav-number">05</span>
+
+                            <h3>Contact Person</h3>
+
+                            <p>
+                                Get in touch with our team
+                            </p>
+
+                        </div>
+
+                        <span class="nav-arrow">↗</span>
+
+                    </a>
+
+
+                </nav>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             POSTER LIGHTBOX
+        ====================================== -->
+
+        <div
+            class="poster-modal"
+            id="posterModal"
+        >
+
+            <button
+                type="button"
+                class="modal-close"
+                id="closeModal"
+                aria-label="Close poster"
+            >
+
+                &times;
+
+            </button>
+
+            <img
+                src="Assets/poster-papdc-2027.jpeg"
+                alt="PAPDC 2027 Official Poster Full Size"
+                class="modal-image"
+            >
+
+        </div>
+
+
+        <!-- =====================================
+             FOOTER
+        ====================================== -->
+
+        <footer class="footer">
+
+            <p>
+                POLYTECHNIC ASIAN PARLIAMENTARY
+                DEBATE CHAMPIONSHIP
+            </p>
+
+            <p>
+                © 2027 PAPDC. ALL RIGHTS RESERVED.
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
